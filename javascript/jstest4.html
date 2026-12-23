@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>브라우저 객체 모델</title>
+    <script>
+        let w=null;
+        //창 열기
+        function wintest(){
+            w =window.open("/inndex.html","newwin",
+                "width=200,height=200, left=300, top=100, location=no");
+                
+
+        }
+
+        //창닫기_창이 있고 닫혀있지 않으면 닫는다.
+        function wintest2(){
+            if(w!=null&& !W.closed){
+                w.closed; //this.closed;
+            }
+        }
+
+        //location 객체 (URL정보)
+         function locationtest(){
+            alert(location.href);
+
+            if(confirm('Naver이동?')){
+                location.href='http:www.naver.com';   
+            }
+         }
+
+         //history 객체 (방문 기록)
+         function history(){
+            history.go(-1); //뒤로가기
+         }
+
+        //클라이언트 화면 해상도 
+         function screentest(){
+            alert(screen.width+","+ screen.height);
+
+         }
+
+         function navigatortest(){
+            alert(navigator.userAgent);
+
+         }
+
+        
+    </script>
+</head>
+<body>
+    <h1>브라우저객체모델</h1>
+    <p><a href="javascript:wintest()">윈도우객체 창-열기</a></p>
+    <p><a href="javascript:wintest2()"></a>윈도우객체 창-닫기</p>
+    <p><a href="javascript:locationtest()"></a>location 객체</p>
+    <p><a href="javascrpit:history()"></a>history 객체</p>
+    <p><a href="javascrpit:screentest()"></a>screen 객체</p>
+    <p><a href="javascrpit:navigatortest()"></a>navigator 객체</p>
+    
+</body>
+</html>
