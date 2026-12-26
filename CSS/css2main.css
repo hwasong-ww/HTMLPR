@@ -31,17 +31,17 @@
     }
     table.table1{
         border: 1px solid black;
-        width: 100%;
+        width: calc(100% - 40px);
         border-collapse: collapse; /*셀사이의 간격 없이 선 표현*/
-        margin: 20px; /*바깥여백*/s
+        margin: 20px; /*바깥여백*/
 
     }
-    table.table1.td{
+    table.table1 td{
         border: 1px solid blueviolet;
         padding: 10px;/*안쪽 여백*/
 
     }
-    table.table1.td:hover{
+    table.table1 td:hover{
         background-color: aquamarine;
         
     }

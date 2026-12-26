@@ -17,7 +17,7 @@
         //변수선언과 연산 (let,var,const)
         function var1(){
             let a=1;
-            let =2;
+            let b=2;
             let c=a+b;
             console.log("c=",c);
             let d= a>=1&& a<=5 && b%2==0;
@@ -45,7 +45,7 @@
             console.log();
         }
 
-        function parameter(){
+        function parameter(x, y){
             let s = x+y;
             console.log(x,"+",y,"=",s);
         }
@@ -60,9 +60,9 @@
             document.getElementById('res').innerHTML='<b>'+res+'</b>';
 
             document.getElementById('res').innerHTML=
-            '<table boder="1"><tr><td>답</td><td>'+res+'</td></tr></table>';
+            '<table border="1"><tr><td>답</td><td>'+res+'</td></tr></table>';
 
-            let str ='<table boder="1"><tr><td>답</td><td>'+res+'</td></tr></table>';
+            let str ='<table border="1"><tr><td>답</td><td>'+res+'</td></tr></table>';
             document.getElementById('res').innerHTML=str;
             
 
@@ -92,7 +92,7 @@
     </p>
 
     <p>
-        <a href="javascript:patmeter(10,20)">계산1
+        <a href="javascript:parameter(10,20)">계산1
         
         </a>
     </p>
@@ -104,7 +104,9 @@
     <p>
         <input type="text" id="num1">
         <input type="text" id="num2">
+        <input type="text" id="num3" readonly>
     </p>
+    <div id="res"></div>
     
 </body>
 </html>

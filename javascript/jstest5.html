@@ -11,11 +11,10 @@
             //아이디가 3~6가 아니면이 조건
             if(id.value.length<3 || id.value.length >6){
                 alert("ID는 3~6자 사이에 적으세요");
+                id.focus();
+                id.select();//뭔가 다른걸 고르면, 바뀐 상태,chainge이벤트 
                 return false;
             }
-            id.focus();
-            id.select();//뭔가 다른걸 고르면, 바뀐 상태,chainge이벤트 
-            return false;
 
             //비밀번호가 5~10가 아니면 입력하세요 
             let pw =document.querySelector('#pw');
@@ -52,7 +51,7 @@
         //글자수 카운트
         function count(){
             let text =document.getElementById('text');
-            let cnt = document.getAnimations('cnt');
+            let cnt = document.getElementById('cnt');
             cnt.innerHTML=text.value.length;
 
         }
@@ -60,7 +59,7 @@
         //이미지를 마우스 포인터로 가리켰을떄 
         function enter(){
             let img1 =document.getElementById('img1');
-            img1.src='../imege/list.png';
+            img1.src='../imege/conanjjang.jpg';
             
     
 
@@ -69,7 +68,7 @@
         //이미지에서 마우스 포인터를 치웠을때 
         function leave(){
              let img1 =document.getElementById('img1');
-            img1.src='../imege/list.png';
+            img1.src='../imege/jjang.jpg';
 
         }
 
@@ -103,13 +102,13 @@
     </form>
     <div>
         <p>최대 20자까지입력하세요.</p>
-        //텍스트아리아안에 바로반응하게 
+        <!--텍스트아리아안에 바로반응하게 -->
         <textarea onkeyup="count()" id="text" ></textarea>
         <span id="cnt">0</span>자 
     </div>
 
     <div>
-        <img src="../imege/list.png" id="img1"
+        <img src="../imege/jjang.jpg" id="img1" width="150" height="200"
          onmouseenter="enter()" onmouseleave="leave()">
     </div>
     

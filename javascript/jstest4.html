@@ -8,7 +8,7 @@
         let w=null;
         //창 열기
         function wintest(){
-            w =window.open("/inndex.html","newwin",
+            w =window.open("../Index.html","newwin",
                 "width=200,height=200, left=300, top=100, location=no");
                 
 
@@ -16,8 +16,8 @@
 
         //창닫기_창이 있고 닫혀있지 않으면 닫는다.
         function wintest2(){
-            if(w!=null&& !W.closed){
-                w.closed; //this.closed;
+            if(w!=null&& !w.closed){
+                w.close(); //this.close();
             }
         }
 
@@ -26,12 +26,12 @@
             alert(location.href);
 
             if(confirm('Naver이동?')){
-                location.href='http:www.naver.com';   
+                location.href='https://www.naver.com';   
             }
          }
 
          //history 객체 (방문 기록)
-         function history(){
+         function goBack(){
             history.go(-1); //뒤로가기
          }
 
@@ -52,11 +52,11 @@
 <body>
     <h1>브라우저객체모델</h1>
     <p><a href="javascript:wintest()">윈도우객체 창-열기</a></p>
-    <p><a href="javascript:wintest2()"></a>윈도우객체 창-닫기</p>
-    <p><a href="javascript:locationtest()"></a>location 객체</p>
-    <p><a href="javascrpit:history()"></a>history 객체</p>
-    <p><a href="javascrpit:screentest()"></a>screen 객체</p>
-    <p><a href="javascrpit:navigatortest()"></a>navigator 객체</p>
+    <p><a href="javascript:wintest2()">윈도우객체 창-닫기</a></p>
+    <p><a href="javascript:locationtest()">location 객체</a></p>
+    <p><a href="javascript:goBack()">history 객체</a></p>
+    <p><a href="javascript:screentest()">screen 객체</a></p>
+    <p><a href="javascript:navigatortest()">navigator 객체</a></p>
     
 </body>
 </html>

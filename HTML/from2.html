@@ -7,13 +7,13 @@
 </head>
 <body>
     <h1>회원가입 </h1> <br>
-    <from action="test" method="post">
+    <form action="../Index.html" method="post" onsubmit="location.href='../Index.html'; return false;">
         <table border="1">
             <tr> 
                 <td>아이디</td>
                 <td>
                     <input type="text" name="id" >
-                    <button>중복확인</button>
+                    <button type="button">중복확인</button>
                 </td>
             </tr>
 
@@ -55,8 +55,8 @@
             <tr>
                 <td>이메일</td>
                 <td>
-                    <input type="email" name="email" >@
-                    <input type="email" name="email" id="ch">
+                    <input type="text" name="email" >@
+                    <input type="text" name="email" id="ch">
                     <select id="ch" name="email">
                         <option value="직접입력">직접입력</option>
                         <option value="naver.com">naver.com</option>
@@ -118,6 +118,6 @@
         </table>
         <button type="submit">가입하기</button>
         <button type="reset" >취소</button>
-    </from>
+    </form>
 </body>
 </html>

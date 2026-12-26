@@ -8,7 +8,7 @@
         window.onload=function(){
             // localStorage sessionStorage = 저장공간 
             let cnt1 = Number(localStorage.getItem('cnt1')) +1;
-            let cnt2 = Number(localStorage.getItem('cnt2')) +1;
+            let cnt2 = Number(sessionStorage.getItem('cnt2')) +1;
             document.getElementById('cnt1').innerHTML=cnt1;
             document.getElementById('cnt2').innerHTML=cnt2;
 
